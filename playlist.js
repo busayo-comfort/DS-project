@@ -25,6 +25,7 @@ class Playlist{
         this.length++;
     }
     // add song to the front of the playlist
+    // big 0 = Time Complexity: O(1)
     addToFront(song){
         const newHead = new Node(song);
          if(!this.head){
@@ -35,4 +36,77 @@ class Playlist{
             this.head = newHead;
         }
     }
+
+    // insert song at a specific index in the playlist
+    // big 0 = Time Complexity: O(n)
+    insertAt(index, song){
+        if(index < 0 || index > this.length) return null;
+        if(index === 0) return this.addToFront(song);
+        if(index === this.length) return this.addSong(song);
+
+        const songToInsert = new Node(song);
+        let current = this.head;
+        for(let i = 0; i < index - 1; i++){ 
+            current = current.next;
+        }
+        songToInsert.next = current.next;
+        current.next = songToInsert;
+    }
+    // remove at index
+    removeAt(index){
+        if(index < 0 || index >= this.length) return null;
+        if(index === 0) {
+            const removedSong = this.head;
+            this.head = this.head.next;
+            this.length--;
+            return removedSong.val;
+        }
+        let current = this.head;
+        for(let i = 0; i < index - 1; i++){
+            current = current.next;
+        }
+        const removedSong = current.next; 
+        current.next = removedSong.next;
+        this.length--;
+        return removedSong.val;
+    }
+    getSongAt(index){
+      if(index < 0 || index >= this.length) return null;
+      if(index === 0) return this.head.val;
+
+      let current = this.head;
+        for(let i = 0; i < index - 1; i++){
+            current = current.next;
+        }
+        return current.song       
+    }
+     reverse() {
+    let prev = null;
+    let current = this.head;
+
+    while (current) {
+      const next = current.next;
+
+      current.next = prev;
+      prev = current;
+      current = next;
+    }
+
+    this.head = prev;
+  }
+
+   toArray() {
+    const songs = [];
+    let current = this.head;
+
+    while (current) {
+      songs.push(current.song);
+      current = current.next;
+    }
+
+    return songs;
+  }
+
 }
+
+module.exports = Playlist
