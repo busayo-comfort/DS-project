@@ -62,6 +62,51 @@ class SongLibrary {
             console.log(this.data[i].describe());
         }
     }
+
+    //challenge A
+    //Time Complexity: O(n^2) - Bubble Sort
+    sortByDuration(){
+        for (let i = 0; i < this.length - 1; i++) {
+            for (let j = 0; j < this.length - i - 1; j++) {
+                if (this.data[j].duration > this.data[j + 1].duration) {
+                    // Swap songs
+                    const temp = this.data[j];
+                    this.data[j] = this.data[j + 1];
+                    this.data[j + 1] = temp;
+                }
+            }
+        }
+    }
+    //challenge B
+    //time Complexity: O(n) - Linear Search
+    
+    removeDuplicate(){
+        const seen = []
+        for(let i = 0; i < this.length; i++){
+            if(seen.includes(this.data[i])) {
+                // Remove the duplicate song
+                delete this.data[i];
+                this.length--;
+            } else {
+                seen.push(this.data[i]);
+            }
+        }
+        return 
+    }
+
+    //challenge C
+    isPalindrome(){
+        let left = 0;
+        let right = this.length - 1;
+        while (left < right) {
+            if (this.data[left].title !== this.data[right].title) {
+                return false;
+            }
+            left++;
+            right--;
+        }
+        return true;
+    }
 }
 
 const library = new SongLibrary();
