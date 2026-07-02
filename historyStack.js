@@ -1,3 +1,4 @@
+
 class HistoryStack{
     constructor(){
         this.songs = []
@@ -33,3 +34,5 @@ stack.push(30);
 stack.pop()
 console.log(stack.peek());  
 console.log(stack);  
+
+module.exports = HistoryStack
