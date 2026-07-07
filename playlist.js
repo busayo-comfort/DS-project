@@ -1,3 +1,5 @@
+const Song = require("./song");
+
 class Node{
     constructor(val){
         this.val = val;
@@ -108,5 +110,11 @@ class Playlist{
   }
 
 }
+
+// const myPlaylist = new Playlist();
+// myPlaylist.addSong(new Song('berry', 'joe', 287, 'highlife'))
+// myPlaylist.addSong(new Song('berry', 'joe', 287, 'highlife'))
+// console.log(myPlaylist);
+
 
 module.exports = Playlist

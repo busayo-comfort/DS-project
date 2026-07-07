@@ -112,6 +112,8 @@ class SongLibrary {
 const library = new SongLibrary();
 library.addSong(new Song("Essence", "Wizkid", 304, "Afrobeats"));
 library.addSong(new Song("Blinding Lights", "The Weeknd", 200, "Pop"));
-library.addSong(new Song("Levitating", "Dua Lipa", 203, "Pop"));
+library.addFirst(new Song("Eyin agba", " haruna", 203, "apala"));
+library.addFirst(new Song("Levitating", "Dua Lipa", 203, "Pop"));
 // console.log(library);
 library.print();
+module.exports = SongLibrary

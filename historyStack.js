@@ -26,13 +26,13 @@ class HistoryStack{
     }
 }
 
-const stack = new HistoryStack();
-stack.push(10);
-stack.push(20);
-stack.push(30);
+// const stack = new HistoryStack();
+// stack.push(10);
+// stack.push(20);
+// stack.push(30);
 
-stack.pop()
-console.log(stack.peek());  
-console.log(stack);  
+// stack.pop()
+// console.log(stack.peek());  
+// console.log(stack);  
 
 module.exports = HistoryStack
