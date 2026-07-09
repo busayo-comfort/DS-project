@@ -1,12 +1,14 @@
 const Song = require('./song');
 const HistoryStack = require('./historyStack');
 const DoublyLinkedList = require('./doubleLinkedList');
+const UpNextQueue = require('./upNextQueue');
 
 class Player {
     constructor() {
         this.dll = null;            // DoublyLinkedList (converted from Playlist)
         this.current = null;        // Current playing position pointer
         this.history = new HistoryStack();  // Recently played songs
+        this.queue = new UpNextQueue();  // UpNextQueue for upcoming songs
     }
 
     // O(n) - Convert singly linked Playlist to doubly linked list structure
@@ -20,7 +22,7 @@ class Player {
         
         while (sllNode) {
             // Append song to DoublyLinkedList
-            this.dll.append(sllNode.song);
+            this.dll.append(sllNode.val);
             sllNode = sllNode.next;
         }
 
