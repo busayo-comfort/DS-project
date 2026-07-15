@@ -63,43 +63,43 @@ class UpNextQueue {
     }
 }
 
-const queue = new UpNextQueue();
+// const queue = new UpNextQueue();
 
-console.log("=== Test UpNextQueue ===");
-console.log("Initial isEmpty:", queue.isEmpty());
-console.log("Initial size:", queue.size());
+// console.log("=== Test UpNextQueue ===");
+// console.log("Initial isEmpty:", queue.isEmpty());
+// console.log("Initial size:", queue.size());
 
-queue.enqueue(new Song("Song A", "Artist 1", 180));
-queue.enqueue(new Song("Song B", "Artist 2", 210));
-queue.enqueue(new Song("Song C", "Artist 3", 195));
-queue.enqueue(new Song("opera mini", "loseyi", 304, "Afrobeats"));
+// queue.enqueue(new Song("Song A", "Artist 1", 180));
+// queue.enqueue(new Song("Song B", "Artist 2", 210));
+// queue.enqueue(new Song("Song C", "Artist 3", 195));
+// queue.enqueue(new Song("opera mini", "loseyi", 304, "Afrobeats"));
 
-console.log("\nAfter enqueuing 4 songs:");
-console.log("Size:", queue.size());
-console.log("isEmpty:", queue.isEmpty());
-console.log("Peek:", queue.peek());
+// console.log("\nAfter enqueuing 4 songs:");
+// console.log("Size:", queue.size());
+// console.log("isEmpty:", queue.isEmpty());
+// console.log("Peek:", queue.peek());
 
-const first = queue.dequeue();
-console.log("\nAfter dequeue:");
-console.log("Removed:", first);
-console.log("Size:", queue.size());
-console.log("Peek:", queue.peek());
+// const first = queue.dequeue();
+// console.log("\nAfter dequeue:");
+// console.log("Removed:", first);
+// console.log("Size:", queue.size());
+// console.log("Peek:", queue.peek());
 
-const second = queue.dequeue();
-console.log("Removed:", second);
-console.log("Size:", queue.size());
+// const second = queue.dequeue();
+// console.log("Removed:", second);
+// console.log("Size:", queue.size());
 
-const third = queue.dequeue();
-console.log("Removed:", third);
-console.log("Size:", queue.size());
-console.log("isEmpty:", queue.isEmpty());
+// const third = queue.dequeue();
+// console.log("Removed:", third);
+// console.log("Size:", queue.size());
+// console.log("isEmpty:", queue.isEmpty());
 
-const fourth = queue.dequeue();
-console.log("Removed:", fourth);
-console.log("Size:", queue.size());
-console.log("isEmpty:", queue.isEmpty());
+// const fourth = queue.dequeue();
+// console.log("Removed:", fourth);
+// console.log("Size:", queue.size());
+// console.log("isEmpty:", queue.isEmpty());
 
-const empty = queue.dequeue();
-console.log("\nDequeue from empty:", empty);
+// const empty = queue.dequeue();
+// console.log("\nDequeue from empty:", empty);
 
 module.exports = UpNextQueue;

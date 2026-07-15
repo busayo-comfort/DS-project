@@ -45,15 +45,15 @@ console.log(songPlayer.previous());
 
 //Enqueue 2 songs into the `UpNextQueue`
 const newQueue = new UpNextQueue();
-console.log( newQueue.enqueue(odumodu));
-console.log( newQueue.enqueue(meters));
+ newQueue.enqueue(odumodu);
+ newQueue.enqueue(meters); 
 
 //dequeue one and play it (push to history)
 console.log('dequeue test----');
 
 const dequeue1 = newQueue.dequeue(meters);
 songPlayer.play()
-console.log(dequeue1);
+
 // 8. Print the `HistoryStack` and `UpNextQueue` at the end. 
 console.log("\n=== FINAL STATE ===");
 console.log(`Current song: ${songPlayer.currentSong().title}`);
